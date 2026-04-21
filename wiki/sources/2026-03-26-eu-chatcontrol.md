@@ -1,32 +1,31 @@
 ---
-tags: [hacker-news]
-created: 2026-03-26
-updated: 2026-03-26
-source_type: Hacker News RSS
-source_path: raw/articles/02-EU-ChatControl.md
+type: rss
+source: Hacker News
+title: "European Parliament decided that Chat Control 1.0 must stop"
+date: 2026-03-26
+url: https://bsky.app/profile/tuta.com/post/3mhxkfowv322c
+author: lemoncookiechip
+tags: #privacy, #surveillance, #eu, #chatcontrol, #politics
 ---
 
-# 欧盟议会否决 Chat Control 大规模监控
+# Source: EU ChatControl Decision
 
-> 欧盟议会投票阻止以儿童保护为名的大规模监控法案，被视为数字权利的胜利。
+[[.raw/articles/02-EU-ChatControl]]
 
-## 基本信息
+## Summary
 
-- **来源类型**：Hacker News RSS
-- **原文位置**：raw/articles/02-EU-ChatControl.md
-- **消化日期**：2026-03-26
+The European Parliament decided that Chat Control 1.0 must stop. This is an important privacy protection vote that blocked mass surveillance measures.
 
-## 核心观点
+Considered a victory for digital rights, protecting EU citizens' communication freedom.
 
-- 欧盟议会否决 Chat Control 监控措施
-- 以儿童保护为名实施大规模监控被阻止
-- 数字隐私权利的胜利
+## Highlights
 
-## 关键概念
+- EU Parliament decided Chat Control 1.0 must stop
+- Blocked implementation of mass surveillance measures
+- Victory for digital rights and privacy protection
+- Protected EU citizens' communication freedom
 
-- [[ChatControl]] — 欧盟监控法案
-- [[数字隐私]] — [待创建]
-- [[欧盟数字监管]] — [待创建]
+## References
 
-## 相关页面
-
+- [Bluesky Post](https://bsky.app/profile/tuta.com/post/3mhxkfowv322c)
+- [Hacker News Discussion](https://news.ycombinator.com/item?id=47529646)

@@ -1,40 +1,31 @@
 ---
-tags: [hacker-news]
-created: 2026-03-26
-updated: 2026-03-26
-source_type: Hacker News RSS
-source_path: raw/articles/03-ChatControl-End.md
+type: rss
+source: Hacker News
+title: 'End of "Chat Control": EU Parliament Stops Mass Surveillance'
+date: 2026-03-26
+url: https://www.patrick-breyer.de/en/end-of-chat-control-eu-parliament-stops-mass-surveillance-in-voting-thriller-paving-the-way-for-genuine-child-protection/
+author: amarcheschi
+tags: #privacy, #surveillance, #eu, #voting, #child-protection
 ---
 
-# 欧盟议会决定 Chat Control 必须停止
+# Source: Chat Control End
 
-> 欧盟议会明确决定停止 Chat Control 1.0，阻止大规模监控措施实施。
+[[.raw/articles/03-ChatControl-End]]
 
-## 基本信息
+## Summary
 
-- **来源类型**：Hacker News RSS
-- **原文位置**：raw/articles/03-ChatControl-End.md
-- **消化日期**：2026-03-26
+The EU Parliament voted in a voting thriller to effectively stop mass surveillance measures, paving the way for genuine child protection.
 
-## 核心观点
+This vote is considered a victory for digital rights, preventing mass surveillance in the name of child protection.
 
-- 欧盟议会决定 Chat Control 1.0 必须停止
-- 阻止大规模监控措施
-- 保护欧盟公民通信自由
+## Highlights
 
-## 关键概念
+- EU Parliament passed Chat Control restriction measures
+- Stopped mass surveillance, protecting genuine child protection
+- Victory for digital rights
+- Surveillance measures in the name of child protection were blocked
 
-- [[ChatControl]] — 与 [[eu-chatcontrol]] 同一事件
+## References
 
-## 与其他素材的关联
-
-- 与 [[eu-chatcontrol]] 同一事件的不同角度报道
-
-## 相关页面
-
-
-## 与其他素材的关联
-
-- 与 [[eu-chatcontrol]] 同一欧盟隐私事件的不同角度报道
-
-## 相关页面
+- [Patrick Breyer Article](https://www.patrick-breyer.de/en/end-of-chat-control-eu-parliament-stops-mass-surveillance-in-voting-thriller-paving-the-way-for-genuine-child-protection/)
+- [Hacker News Discussion](https://news.ycombinator.com/item?id=47529609)

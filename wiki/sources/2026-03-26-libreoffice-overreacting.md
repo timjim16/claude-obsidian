@@ -1,31 +1,31 @@
 ---
-tags: [hacker-news]
-created: 2026-03-26
-updated: 2026-03-26
-source_type: Hacker News RSS
-source_path: raw/articles/05-LibreOffice-Overreacting.md
+type: rss
+source: Hacker News
+title: "LibreOffice and the Art of Overreacting"
+date: 2026-03-26
+url: https://blog.documentfoundation.org/blog/2026/03/25/libreoffice-and-the-art-of-overreacting/
+author: bundie
+tags: #software, #libreoffice, #development, #project-management, #overreacting
 ---
 
-# LibreOffice 与项目管理过度反应
+# Source: LibreOffice Overreacting
 
-> LibreOffice 项目管理案例：过度反应会伤害开源社区，强调保持冷静、专注于重要事项。
+[[.raw/articles/05-LibreOffice-Overreacting]]
 
-## 基本信息
+## Summary
 
-- **来源类型**：Hacker News RSS
-- **原文位置**：raw/articles/05-LibreOffice-Overreacting.md
-- **消化日期**：2026-03-26
+Article discusses overreacting in the LibreOffice project and how to avoid common project management pitfalls.
 
-## 核心观点
+The author emphasizes the importance of staying calm and focusing on what matters, rather than overreacting to every small issue.
 
-- LibreOffice 项目中的过度反应问题
-- 项目管理常见陷阱
-- 保持冷静、专注于重要事项
+## Highlights
 
-## 关键概念
+- Overreacting issues in the LibreOffice project
+- Avoiding common project management pitfalls
+- Stay calm, focus on what matters
+- Don't overreact to every small issue
 
-- [[开源治理]] — [待创建]
-- [[项目管理]] — [待创建]
+## References
 
-## 相关页面
-
+- [LibreOffice Blog Article](https://blog.documentfoundation.org/blog/2026/03/25/libreoffice-and-the-art-of-overreacting/)
+- [Hacker News Discussion](https://news.ycombinator.com/item?id=47528605)

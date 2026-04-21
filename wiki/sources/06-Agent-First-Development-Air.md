@@ -1,7 +1,7 @@
 ---
 tags: [agent, jetbrains, 工具体验]
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-04-21
 source_type: blog
 source_path: raw/articles/06-Agent-First-Development-Air.md
 ---

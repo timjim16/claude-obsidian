@@ -1,12 +1,12 @@
 ---
-tags: [agent, langchain, ACP, jetbrains, 可观测性]
+tags: [agent, jetbrains, acp, langchain]
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-04-21
 source_type: blog
 source_path: raw/articles/07-ACP-Deep-Agents-JetBrains.md
 ---
 
-# ACP + Deep Agents：从 Claude Code 分离出来的定制 Agent
+# ACP + Deep Agents：LangChain 替代 Claude Code 的 JetBrains 方案
 
 ## 基本信息
 
@@ -17,26 +17,28 @@ source_path: raw/articles/07-ACP-Deep-Agents-JetBrains.md
 
 ## 核心观点
 
-1. **Claude Code 不是魔法，是工程实现**：harness 层就是软件，任何开发者都可以按需塑造
-2. **LangChain Deep Agents + ACP 协议完整替代 Claude Code**：IDE 内运行，无缝切换模型（Anthropic/OpenAI），全程 LangSmith 可观测
-3. **IDE 内 Agent 的核心价值**：`@mention` 文件/代码块、在上下文窗口指向文件、快速手写小修改——不是替代 IDE，是融合
-4. **ACP 协议映射**：write_todos → agent plans；permission requests → agent interrupts；session persistence → checkpointers
-5. **多模型切换的实际意义**：Anthropic 宕机时无缝切 OpenAI，并发现不同模型的 quirks，用于选择最优解法
+1. **Claude Code 的替代方案**：LangChain Deep Agents + ACP 协议在 JetBrains IDE 内运行，完全替代 Claude Code
+2. **IDE 内 Agent 的价值**：`@mention` 文件/代码块、在上下文窗口中指向文件、快速手写小修改
+3. **ACP 映射**：write_todos → agent plans；permission requests → agent interrupts；session persistence → checkpointers
+4. **LangSmith 可观测性**：能看到所有 passed context、tool calls、harness 行为
+5. **多模型切换**：Anthropic 宕机时无缝切换到 OpenAI GPT，发现不同模型的 quirks
+6. **核心结论**：The harness layer is just software, and software is something any developer can shape to fit how they want to work
 
 ## 关键概念
 
-- **ACP 协议**：Agent Client Protocol，IDE 与 AI Agent 交互的开放协议（区别于 MCP）
-- **Deep Agents**：LangChain 的 Agent 框架，支持 filesystem tools、shell、write_todos、sub-agents
-- [[Harness Engineering]] — "模型是插件，harness 是基础设施"的设计哲学
-- **可观测性**：LangSmith tracing 揭示 Agent 内部行为
+- **ACP (Agent Client Protocol)** — Deep Agents 的通信协议
+- **Deep Agents** — LangChain 的 Agent 框架
+- **Harness Layer** — Agent 运行的底层 harness，本质是软件，任何开发者都可以塑造
+- **IDE 内 Agent** — 在 IDE 内直接与代码库交互的 Agent
+- [[Claude Code]] — 被替代的参照产品
+- [[LangChain]] — LLM 应用开发框架
 
 ## 原文精彩摘录
 
-> It proved that Claude Code isn't magic but a bundle of very clever tricks rolled into a neat package. The harness layer is just software, and software is something any developer can shape to fit how they want to work.
+> What started as a small late-night project worked on around taking care of his newborn daughter turned into a huge success. It proved that Claude Code isn't magic but a bundle of very clever tricks rolled into a neat package.
 
 ## 相关页面
 
-- [[06-Agent-First-Development-Air]] — JetBrains 自家 Agent 产品的开发体验
-- [[2026-04-03-claude-code-deep-analysis]] — Claude Code 源码揭示的 harness 工程全貌
-- [[工业级AI-Agent]] — L1 模型适配层的设计哲学
-- [[Claude Code]] — ACP+Deep Agents 方案对比的参照
+- [[06-Agent-First-Development-Air]] — 另一个 JetBrains Agent 方案
+- [[Claude Code]] — 被替代的产品
+- [[工业级AI-Agent]] — Agent 能力模型
